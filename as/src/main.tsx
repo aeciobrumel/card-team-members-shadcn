@@ -2,9 +2,14 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import Page from './Page.tsx'
+import { ThemeProvider } from './components/provider/theme-provider.tsx'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <Page />
+    <ThemeProvider defaultTheme="dark" storageKey="vite-ui-theme">
+
+      <Page />
+    </ThemeProvider>
+
   </StrictMode>,
 )
