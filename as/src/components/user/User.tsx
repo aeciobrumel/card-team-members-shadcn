@@ -18,9 +18,9 @@ const User = (user: UserI) => {
                 <AvatarFallback>
                 </AvatarFallback>
             </Avatar>
-            <div className="flex-1 ">
-                <div className="">{user.name}</div>
-                <div className="text-sm text-muted-foreground">{user.description}</div>
+            <div className="flex-1 overflow-x-hidden">
+                <div className="truncate">{user.name}</div>
+                <div className="text-sm text-muted-foreground truncate">{user.description}</div>
             </div>
             <div>
                 <Combobox value={role} setValue={setRole} />
