@@ -1,8 +1,11 @@
 import type { UserI } from "@/types/UserI";
 import { Avatar, AvatarFallback, AvatarImage } from "../ui/avatar";
 import { Combobox } from "../ui/Combobox";
+import { useState } from "react";
 
 const User = (user: UserI) => {
+
+    const [role, setRole] = useState(user.role)
     return (
 
 
@@ -20,7 +23,7 @@ const User = (user: UserI) => {
                 <div className="text-sm text-muted-foreground">{user.description}</div>
             </div>
             <div>
-                <Combobox></Combobox>
+                <Combobox value={role} setValue={setRole} />
             </div>
         </div>
 
